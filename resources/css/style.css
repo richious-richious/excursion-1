@@ -1,0 +1,16 @@
+body { 
+    background-color: #000000;
+    test-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.headder--main {
+    font-weight: normal;
+    font-size: 50px;
+    color: #ffffff;
+}
+
+.link--cta {
+    font-size: 16 px;
+    color: #aquamarine;
+}
